@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.KelasYar" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorSurfaceContainer">@color/surface_container</item>
+        <item name="colorSurfaceContainerLow">@color/surface_container_low</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_container_highest</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="kyHeroBg">?attr/colorPrimary</item>
+        <item name="kyOnHero">?attr/colorOnPrimary</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.KY.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.KY.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.KY.Large</item>
+        <item name="bottomNavigationStyle">@style/KY.BottomNav</item>
+
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme.KelasYar" parent="Base.Theme.KelasYar">
+        <item name="colorPrimary">#0E9B69</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#CFF4E2</item>
+        <item name="colorOnPrimaryContainer">#04251A</item>
+        <item name="colorSecondaryContainer">#CFF4E2</item>
+        <item name="colorOnSecondaryContainer">#04251A</item>
+    </style>
+    <style name="Theme.KelasYar.Blue" parent="Base.Theme.KelasYar">
+        <item name="colorPrimary">#2563EB</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#DBE7FF</item>
+        <item name="colorOnPrimaryContainer">#0B1F4D</item>
+        <item name="colorSecondaryContainer">#DBE7FF</item>
+        <item name="colorOnSecondaryContainer">#0B1F4D</item>
+    </style>
+    <style name="Theme.KelasYar.Purple" parent="Base.Theme.KelasYar">
+        <item name="colorPrimary">#7C3AED</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#EBDDFF</item>
+        <item name="colorOnPrimaryContainer">#24005B</item>
+        <item name="colorSecondaryContainer">#EBDDFF</item>
+        <item name="colorOnSecondaryContainer">#24005B</item>
+    </style>
+    <style name="Theme.KelasYar.Orange" parent="Base.Theme.KelasYar">
+        <item name="colorPrimary">#EA580C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFE0CC</item>
+        <item name="colorOnPrimaryContainer">#3A1300</item>
+        <item name="colorSecondaryContainer">#FFE0CC</item>
+        <item name="colorOnSecondaryContainer">#3A1300</item>
+    </style>
+    <style name="Theme.KelasYar.Rose" parent="Base.Theme.KelasYar">
+        <item name="colorPrimary">#E11D48</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFD9E1</item>
+        <item name="colorOnPrimaryContainer">#40000F</item>
+        <item name="colorSecondaryContainer">#FFD9E1</item>
+        <item name="colorOnSecondaryContainer">#40000F</item>
+    </style>
+    <style name="ShapeAppearance.KY.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="ShapeAppearance.KY.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+    <style name="ShapeAppearance.KY.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!-- bottom bar: white surface, pill indicator -->
+    <style name="KY.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">?attr/colorSurfaceContainer</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- page title -->
+    <style name="KY.Title" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- card: filled, big radius, no outline -->
+    <style name="KY.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+    <!-- section heading inside a card -->
+    <style name="KY.Section" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="KY.Sub" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+    <style name="KY.Label" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+    <!-- big time button in the add-class form -->
+    <style name="KY.TimeButton" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:textDirection">ltr</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+    <!-- white button on the coloured hero card -->
+    <style name="KY.HeroButton" parent="Widget.Material3.Button">
+        <item name="backgroundTint">?attr/kyOnHero</item>
+        <item name="android:textColor">?attr/kyHeroBg</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="iconTint">?attr/kyHeroBg</item>
+    </style>
+</resources>

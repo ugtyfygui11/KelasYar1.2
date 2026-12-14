@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hero card colours: follow the chosen accent, differ between light and dark -->
+    <attr name="kyHeroBg" format="color|reference" />
+    <attr name="kyOnHero" format="color|reference" />
+</resources>

@@ -20,13 +20,25 @@ jobs:
           gradle-version: 8.7
 
       # Always produced: works on every phone.
+      # Retries up to 3 times: downloads sometimes fail with HTTP 429 (too many requests).
       - name: Build debug APK
-        run: gradle assembleDebug --no-daemon
+        run: |
+          for i in 1 2 3; do
+            gradle assembleDebug --no-daemon && exit 0
+            echo "Attempt $i failed, waiting before retry..."
+            sleep $((i * 40))
+          done
+          exit 1
 
       # Smaller and faster. If it ever fails, the debug APK above is still delivered.
       - name: Build release APK (optimized)
         continue-on-error: true
-        run: gradle assembleRelease --no-daemon
+        run: |
+          for i in 1 2 3; do
+            gradle assembleRelease --no-daemon && exit 0
+            sleep $((i * 40))
+          done
+          exit 1
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
